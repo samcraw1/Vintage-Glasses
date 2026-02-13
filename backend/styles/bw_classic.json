@@ -1,0 +1,24 @@
+{
+  "id": "bw_classic",
+  "name": "B&W Classic",
+  "description": "High contrast black and white, heavy grain, deep blacks, crushed shadows, slight halation on highlights",
+  "processing": {
+    "contrast": 1.4,
+    "grayscale": true,
+    "shadow_crush": {
+      "threshold": 60,
+      "factor": 0.5
+    },
+    "highlight_halation": {
+      "threshold": 200,
+      "factor": 1.05
+    }
+  },
+  "overlays": {
+    "grain": {
+      "intensity": 0.12,
+      "type": "heavy"
+    }
+  },
+  "ai_prompt": "classic black and white photograph, high contrast, heavy film grain, deep rich blacks, crushed shadow detail, slight halation glow on highlights, timeless monochrome photography"
+}

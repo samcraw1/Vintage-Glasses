@@ -1,0 +1,29 @@
+{
+  "id": "polaroid",
+  "name": "Polaroid",
+  "description": "White border frame, slightly desaturated warm tones, soft focus edges, optional handwritten caption",
+  "processing": {
+    "brightness": 1.05,
+    "contrast": 0.95,
+    "saturation": 0.75,
+    "tint": {
+      "r": 1.08,
+      "g": 1.02,
+      "b": 0.90
+    }
+  },
+  "overlays": {
+    "grain": {
+      "intensity": 0.03,
+      "type": "light"
+    },
+    "border": {
+      "type": "polaroid",
+      "side": 30,
+      "top": 30,
+      "bottom": 80,
+      "color": [255, 255, 255]
+    }
+  },
+  "ai_prompt": "polaroid instant photo, slightly faded warm tones, soft focus on edges, nostalgic feel, white polaroid border frame, vintage instant film look"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "disposable",
+  "name": "Disposable",
+  "description": "Heavy flash, slight overexposure, green/yellow tint, datestamp overlay, soft vignette, visible grain",
+  "processing": {
+    "brightness": 1.2,
+    "contrast": 0.9,
+    "saturation": 0.85,
+    "tint": {
+      "r": 0.95,
+      "g": 1.05,
+      "b": 0.85
+    }
+  },
+  "overlays": {
+    "grain": {
+      "intensity": 0.08,
+      "type": "medium"
+    },
+    "vignette": {
+      "strength": 0.4
+    },
+    "datestamp": {
+      "enabled": true,
+      "color": [255, 140, 0],
+      "position": "bottom_right"
+    }
+  },
+  "ai_prompt": "disposable camera photo, heavy camera flash, slight overexposure, green and yellow color cast, film grain, soft vignette, authentic disposable camera aesthetic, orange date stamp"
+}

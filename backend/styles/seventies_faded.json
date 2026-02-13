@@ -1,0 +1,31 @@
+{
+  "id": "70s_faded",
+  "name": "70s Faded",
+  "description": "Heavy fade on blacks, orange and teal color shift, sun-bleached highlights, heavy warm grain, rounded vignette",
+  "processing": {
+    "brightness": 1.15,
+    "contrast": 0.7,
+    "saturation": 0.65,
+    "tint_highlights": {
+      "r": 1.12,
+      "g": 1.02,
+      "b": 0.88
+    },
+    "tint_shadows": {
+      "r": 0.90,
+      "g": 1.05,
+      "b": 1.10
+    }
+  },
+  "overlays": {
+    "grain": {
+      "intensity": 0.10,
+      "type": "heavy"
+    },
+    "vignette": {
+      "strength": 0.5,
+      "shape": "round"
+    }
+  },
+  "ai_prompt": "1970s vintage photograph, heavily faded lifted blacks, orange and teal color grading, sun-bleached washed out highlights, heavy warm film grain, rounded vignette, nostalgic retro 70s aesthetic"
+}
